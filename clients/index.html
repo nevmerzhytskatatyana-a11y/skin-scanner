@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI-сканер шкіри</title>
+<meta name="claude:search" content="A three-language AI skin scanner lead magnet: a short quiz about sleep, water, digestion, nutrition and perimenopause, then a selfie, then a personal skin report with possible inner causes, lifestyle tips and up to three nutrition products. Works in Ukrainian, Russian and English. Similar to a beauty brand's face-analysis app or skin quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#0f1a16);--card:light-dark(#ffffff,#16251f);--ink:light-dark(#14201b,#eef3ef);--mute:light-dark(#5d6b65,#9fb0a8);--g:#14503c;--g2:light-dark(#e3efe8,#1d3a2f);--p:#6b3fa0;--p2:light-dark(#efe8f8,#2b2040);--o:#ef7d2d;--line:light-dark(#e6e1da,#27392f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,label:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--g);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}.brand span{display:grid;line-height:1.2}.brand b{font-weight:800;font-size:15px}.brand small{font-size:13px;opacity:.85}
+.langs{display:flex;gap:4px;background:rgba(255,255,255,.12);border-radius:99px;padding:4px}
+.langs button{border:0;background:none;color:#fff;padding:8px 10px;font-size:14px;border-radius:99px;min-height:36px;font-weight:600}
+.langs button[aria-pressed=true]{background:#fff;color:var(--g)}
+</style>
+<header><div class="wrap" style="min-height:66px"><div class="brand"><img src="../avatar.jpg" alt=""><span><b>@tania_pro_health</b><small data-t="role"></small></span></div>
+<div class="langs" role="group" aria-label="Language">
+<button data-lang="uk" aria-pressed="true">UA</button><button data-lang="ru" aria-pressed="false">RU</button><button data-lang="en" aria-pressed="false">EN</button>
+</div></div></header>
+
+<style>
+.hero{background:var(--g);color:#fff;padding:28px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(32px,6.5vw,50px)}
+.hero p{font-size:17px;max-width:34em;opacity:.92;margin:0 0 12px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;background:var(--o);color:#fff;font-weight:800;padding:16px 26px;min-height:52px;font-size:17px;text-decoration:none}
+.cta.alt{background:var(--p)}
+.cta.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.facts{display:grid;gap:8px;margin:0 0 22px;padding:0;list-style:none;font-size:16px;max-width:34em}.facts li{display:flex;gap:10px}.facts li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#fff;color:var(--g);font-weight:800;display:grid;place-items:center;font-size:14px}
+.scan{display:block;width:min(340px,80%);margin:22px auto -6px}
+</style>
+<section id="s-hero" class="hero"><div class="wrap">
+<h1 data-t="heroTitle"></h1>
+<p data-t="heroSub"></p>
+<ul class="facts"><li data-t="f1"></li><li data-t="f2"></li><li data-t="f3"></li></ul>
+<button class="cta" id="start" data-t="start"></button>
+<svg class="scan" viewBox="0 0 340 250" aria-hidden="true">
+<defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef7d2d" stop-opacity="0"/><stop offset=".5" stop-color="#ef7d2d" stop-opacity=".9"/><stop offset="1" stop-color="#ef7d2d" stop-opacity="0"/></linearGradient></defs>
+<rect x="40" y="0" width="260" height="260" rx="40" fill="#1d6a50"/>
+<ellipse cx="170" cy="140" rx="70" ry="92" fill="#f4d9c4"/>
+<path d="M100 120c0-60 30-92 70-92s70 32 70 92c-12-34-40-52-70-52s-58 18-70 52z" fill="#3a2a22"/>
+<ellipse cx="146" cy="138" rx="7" ry="5" fill="#3a2a22"/><ellipse cx="194" cy="138" rx="7" ry="5" fill="#3a2a22"/>
+<path d="M156 186q14 10 28 0" stroke="#b5645a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M70 40h-14v14M270 40h14v14M70 240h-14v-14M270 240h14v-14"/></g>
+<g font-size="11" font-weight="700" fill="#fff"><circle cx="120" cy="112" r="4" fill="#ef7d2d"/><circle cx="214" cy="166" r="4" fill="#ef7d2d"/><circle cx="160" cy="168" r="4" fill="#c9a6f0"/></g>
+<rect x="50" y="0" width="240" height="34" fill="url(#sg)"><animate attributeName="y" values="10;220;10" dur="3.2s" repeatCount="indefinite"/></rect>
+</svg>
+</div></section>
+
+<style>
+.panel{padding:28px 0 40px}
+.bar{height:8px;background:var(--g2);border-radius:99px;overflow:hidden;margin:0 0 22px}
+.bar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+.step{font-size:14px;color:var(--mute);margin:0 0 6px}
+.q h2{font-size:clamp(22px,4.5vw,30px)}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:start;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:14px 16px;min-height:56px;font-weight:600}
+.opt[aria-pressed=true]{border-color:var(--g);background:var(--g2)}
+.opt b{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line)}
+.opt[aria-pressed=true] b{border:7px solid var(--g)}
+.sl{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px}
+.sl output{display:block;font-size:44px;font-weight:800;color:var(--g);line-height:1}
+.sl input{width:100%;accent-color:var(--g);height:44px}
+.anc{display:grid;gap:6px;margin:6px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.anc li{display:flex;gap:10px}.anc li span{flex:none;font-weight:800;color:var(--ink);width:1.6em}
+.anc li.on{color:var(--ink);font-weight:600}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+</style>
+<section id="s-quiz" class="panel hide"><div class="wrap">
+<div class="bar"><i id="pbar"></i></div>
+<p class="step" id="qstep"></p>
+<div class="q" id="qbox"></div>
+<div class="nav"><button class="cta ghost" id="back" data-t="back"></button><button class="cta" id="next" data-t="next"></button></div>
+</div></section>
+
+<style>
+.ph{display:grid;gap:18px}
+.frame{position:relative;aspect-ratio:3/4;max-width:340px;width:100%;margin:0 auto;border-radius:24px;background:var(--g2);overflow:hidden;display:grid;place-items:center}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tips{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.tips li{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
+.tips li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--o);margin-top:7px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.consent input{width:22px;height:22px;flex:none;accent-color:var(--g)}
+.err{color:#c0392b;font-weight:600}
+</style>
+<section id="s-photo" class="panel hide"><div class="wrap ph">
+<div><h2 data-t="phTitle" style="font-size:clamp(24px,5vw,32px)"></h2><p class="hint" data-t="phSub"></p></div>
+<div class="frame" id="frame"><span id="noimg" style="color:var(--mute);padding:20px;text-align:center" data-t="phEmpty"></span>
+<svg viewBox="0 0 300 400" aria-hidden="true"><ellipse cx="150" cy="190" rx="105" ry="140" fill="none" stroke="#ef7d2d" stroke-width="4" stroke-dasharray="10 8"/></svg></div>
+<div class="btns">
+<label class="cta" for="cam" data-t="selfie" tabindex="0"></label>
+<label class="cta ghost" for="file" data-t="upload" tabindex="0"></label>
+<input id="cam" type="file" accept="image/*" capture="user" class="hide">
+<input id="file" type="file" accept="image/*" class="hide">
+</div>
+<ul class="tips"><li data-t="t1"></li><li data-t="t2"></li><li data-t="t3"></li><li data-t="t4"></li></ul>
+<label class="consent"><input type="checkbox" id="agree"><span data-t="consent"></span></label>
+<p class="err hide" id="perr"></p>
+<div class="nav"><button class="cta ghost" id="pback" data-t="back"></button><button class="cta" id="analyze" data-t="analyze" disabled></button></div>
+</div></section>
+
+<style>
+.load{min-height:70vh;display:grid;place-items:center;text-align:center}
+.ring{width:120px;height:120px;border-radius:50%;border:8px solid var(--g2);border-top-color:var(--o);margin:0 auto 22px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.ls{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px;color:var(--mute);font-weight:600}
+.ls li.done{color:var(--g)}.ls li.done::before{content:"✓ "}
+.ls li.now{color:var(--ink)}
+</style>
+<section id="s-load" class="panel hide"><div class="wrap load"><div>
+<div class="ring"></div>
+<h2 id="lmsg" style="font-size:24px"></h2>
+<ul class="ls" id="lsteps"></ul>
+</div></div></section>
+
+<style>
+.res h2{font-size:clamp(24px,5vw,34px)}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--g);color:#fff;border-radius:22px;padding:22px}
+.gauge{width:128px;height:128px}
+.top dl{margin:0;display:grid;gap:4px}.top dt{font-size:13px;opacity:.8}.top dd{margin:0 0 6px;font-weight:800;font-size:20px}
+.sum{font-size:17px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.pc h3{font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:center;margin:0 0 8px}
+.tag{font-size:12px;font-weight:800;border-radius:99px;padding:3px 10px;flex:none}
+.tag.good{background:#d9f2e3;color:#14503c}.tag.medium{background:#fde9d6;color:#9a4a10}.tag.attention{background:#f9d9d9;color:#9b2222}
+.meter{height:8px;border-radius:99px;background:var(--g2);overflow:hidden;margin:0 0 8px}.meter i{display:block;height:100%}
+.pc p{margin:0 0 6px;font-size:15px}.pc .cause{color:var(--mute);font-size:14px}
+.sec{margin:30px 0 0}
+.needs{display:grid;gap:14px}
+.nd{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--o);border-radius:16px;padding:16px 18px}
+.nd h3{font-size:19px;margin:0 0 6px}.nd .lk{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.nd .lk span{font-size:12px;font-weight:700;background:var(--g2);border-radius:99px;padding:3px 10px}
+.nd p{margin:0 0 10px;font-size:15px}.nd h4{font-size:14px;margin:10px 0 4px;color:var(--g)}.nd ul{margin:0;padding-inline-start:1.1em;font-size:15px}
+:root[data-theme=dark] .nd h4{color:#7fd1a8}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nd h4{color:#7fd1a8}}
+.bridge p{margin:0 0 10px}.bridge p:last-child{margin:0}
+.send{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:15px}.send input{width:22px;height:22px;flex:none;accent-color:var(--o)}
+.life{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.life div{background:var(--g2);border-radius:16px;padding:14px 16px}
+.life ul{margin:0;padding-inline-start:1.1em;font-size:15px}
+.bridge{background:var(--p2);border-radius:18px;padding:18px;margin:14px 0;font-size:16px}
+.prod{display:grid;gap:12px}
+.pr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:var(--card);border:2px solid var(--p);border-radius:18px;padding:16px}
+.pr .n{width:84px;height:84px;border-radius:14px;background:var(--p2);display:grid;place-items:center;overflow:hidden}.pr .n img{width:100%;height:100%;object-fit:contain}.pr .n svg{width:60px;height:60px}
+.pr .shop{display:inline-flex;margin-top:10px;padding:10px 16px;min-height:44px;border-radius:12px;background:var(--p);color:#fff;font-weight:700;text-decoration:none;align-items:center}
+.pr h3{font-size:19px;margin:0 0 4px}.pr p{margin:0;font-size:15px}
+.care{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:14px 16px;font-size:15px}
+.final{background:var(--g);color:#fff;border-radius:22px;padding:24px;margin:30px 0 0}
+.final h2{color:#fff}.stp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px}.stp+.stp{margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2)}.stp>span{width:36px;height:36px;border-radius:50%;background:var(--o);color:#fff;font-weight:800;display:grid;place-items:center}.stp h3{color:#fff;font-size:20px;margin:4px 0 12px}.cta.wh{background:#fff;color:var(--g)}
+.disc{font-size:13px;color:var(--mute);margin:20px 0 0}
+@media(max-width:480px){.top{grid-template-columns:1fr;justify-items:center;text-align:center}}
+</style>
+<section id="s-res" class="panel hide"><div class="wrap res">
+<h2 data-t="resTitle"></h2>
+<div class="top"><svg class="gauge" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="12"/><circle id="garc" cx="60" cy="60" r="50" fill="none" stroke="#ef7d2d" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 315" transform="rotate(-90 60 60)"/><text id="gtxt" x="60" y="68" text-anchor="middle" font-size="28" font-weight="800" fill="#fff"></text></svg>
+<dl><dt data-t="skinAge"></dt><dd id="rage"></dd><dt data-t="skinType"></dt><dd id="rtype"></dd></dl></div>
+<p class="sum" id="rsum"></p>
+<div class="grid" id="rparams"></div>
+<div class="bridge" style="margin-top:22px;border-inline-start:5px solid var(--o)"><p data-t="tease1"></p><p data-t="tease2" style="margin:0"></p></div>
+<div class="sec"><h2 data-t="needTitle"></h2><p class="hint" data-t="needSub"></p><div class="needs" id="rneeds"></div></div>
+<div class="sec"><h2 id="ptitle" data-t="prodTitle"></h2><div class="bridge" id="rbridge"></div><div class="prod" id="rprod"></div><p class="care" id="rcare"></p><p class="disc hide" id="riso" data-t="iso"></p></div>
+<div class="final">
+<div class="stp"><span>1</span><div><h3 data-t="step1"></h3><button class="cta wh" id="copymsg" data-t="copyRes"></button></div></div>
+<div class="stp"><span>2</span><div><h2 id="ctat" data-t="ctaTitle"></h2><p id="ctas" data-t="ctaSub"></p><a class="cta" id="tglink" href="#"></a>
+<div class="brand" style="margin-top:14px;color:#fff"><img src="../avatar.jpg" alt=""><span><b>@tania_pro_health</b><small data-t="role"></small></span></div>
+<label class="send"><input type="checkbox" id="sendres" checked><span data-t="sendRes"></span></label></div></div>
+</div>
+<div class="btns" style="justify-content:flex-start;margin-top:16px"><button class="cta ghost" id="again" data-t="again"></button></div>
+<p class="disc" data-t="disc"></p>
+</div></section>
+
+<script>
+{
+const T={
+uk:{step1:"Спершу скопіюйте результати сканера",copied:"✓ Скопійовано",proof:"Я сама користуюся цією системою — і разом зі мною мільйони людей у світі вже відчули, як змінюються самопочуття і зовнішній вигляд.",role:"wellness-провідник",heroTitle:"Дізнайтеся, що заважає вам виглядати і почуватися молодше — і як це виправити",heroSub:"Коротке опитування + селфі. За 2 хвилини AI-сканер:",f1:"оцінить 13 параметрів вашої шкіри",f2:"покаже внутрішні причини, які впливають на ваш зовнішній вигляд",f3:"підбере персональну програму, як прибрати ці причини, щоб виглядати і почуватися молодше",tease1:"Далі — ваші персональні рекомендації. Збережіть їх або зробіть скриншот.",tease2:"А в самому кінці я покажу найпростіший спосіб виконати їх усі: без складних дієт, суворого контролю харчування та виснажливих тренувань. Навіть якщо у вас дуже активне, стресове життя.",leadPT:"Якщо дотримуватися всіх рекомендацій складно, є простіше рішення",leadPitch:"У реальному житті дуже складно дотримуватися всіх рекомендацій: щодня з'їдати потрібні норми мікроелементів, жити за суворою системою харчування і тренувань. Сон і їжа часто не складаються.\n\nЯкщо ви не хочете збирати гори різних добавок і пити жменями таблетки з аптеки, не знаючи, чи вони засвоюються (зазвичай максимум на 30%), — німецькі науковці вже знайшли просте рішення. Вони розробили програму клітинного живлення, яка допомагає почуватися і виглядати молодше.\n\nНапишіть мені в Telegram, і я розповім про німецьку систему клітинного живлення зі спеціальною технологією доставки нутрієнтів прямо в клітину. Вона дає біодоступність (засвоєння мікроелементів) до 98%. Система має понад 100 патентів, а міжнародна німецька компанія працює в понад 100 країнах і має понад 33 роки досвіду.",needTitle:"Чого може не вистачати вашому організму",needSub:"Проблеми, які показав сканер, рідко бувають окремо. Ось що за ними часто стоїть і скільки чого потрібно щодня.",needDaily:"Що потрібно щодня",needHab:"Що ще важливо",lifeTitle:"Загальні звички",leadCtaT:"Отримайте персональну програму догляду і омолодження",leadCtaSub:"Напишіть мені в Telegram — безкоштовно підберу догляд і рекомендації саме під ваш результат.",leadBtn:"Отримати персональну програму догляду і омолодження за результатами сканування",copyRes:"Скопіювати результати сканера",sendRes:"Надіслати мої результати, щоб на їх основі підібрати персональну програму омолодження",resFull:"Мої результати AI-сканера",leadMsg:"Привіт! Хочу отримати персональну програму догляду і омолодження та безкоштовно підібрати догляд і харчування.",resL:"Мій результат AI-сканера",ageL:"вік шкіри",attL:"звернути увагу",bridge:"У нашому темпі життя важко щодня виконувати всі ці рекомендації. Тому правильний догляд і харчування можна спростити: додати готові коктейлі, у яких 350 вчених зібрали всі потрібні мікронутрієнти з біодоступністю 98%. Просто випиваючи смачний коктейль, ви вже отримуєте все необхідне для здоров'я і шкіри.",tgMsg:'Привіт! Хочу потрапити на безкоштовну консультацію з підбору продуктів для омолодження самопочуття і зовнішності. Також цікаво дізнатися про знижку 30%.',shopBtn:'Дивитися в магазині',copyMsg:'Скопіювати текст повідомлення',heic:"Цей формат фото (HEIC) не відкривається. Зробіть скриншот фото і завантажте його, або в налаштуваннях камери оберіть JPEG.",badFile:"Не вдалося відкрити фото. Спробуйте інше фото або скриншот.",busy:"Забагато запитів. Зачекайте хвилину і спробуйте ще раз.",start:"Почати сканування",back:"Назад",next:"Далі",of:"Питання {a} з {b}",
+phTitle:"Тепер селфі",phSub:"Фото потрібне лише для аналізу і ніде не зберігається.",phEmpty:"Тут з'явиться ваше фото",selfie:"Зробити селфі",upload:"Завантажити фото",t1:"Обов'язково хороше світло, бажано денне: станьте обличчям до вікна",t2:"Крупно: обличчя повністю в рамці, нічого не обрізано",t3:"Без макіяжу, волосся прибране з обличчя",t4:"Дивіться прямо в камеру, без фільтрів",consent:"Я погоджуюся на обробку фото для аналізу. Фото не зберігається.",analyze:"Аналізувати",
+l1:"Аналізую анкету",l2:"Зчитую обличчя",l3:"Оцінюю 13 параметрів шкіри",l4:"Шукаю можливі причини",l5:"Підбираю догляд",l6:"Підбираю харчування",l7:"Майже готово",
+resTitle:"Ваш розбір шкіри",skinAge:"Орієнтовний вік шкіри",skinType:"Тип шкіри",lifeN:"Харчування",lifeS:"Сон",lifeM:"Рух",lifeC:"Догляд",prodTitle:"Щоб спростити собі все це",careL:"Догляд для обличчя: ",
+ctaTitle:"Підберемо продукти саме під вас",ctaSub:"Уже за короткий час ви відчуєте, що почуваєтеся краще, а виглядаєте свіжіше і молодше. Отримайте від Тані безкоштовну консультацію з підбору + можливість купити продукти зі знижкою до 30%.",ctaBtn:"Написати Тані",again:"Пройти ще раз",
+iso:"Women+ і Generation 50+ містять ізофлавони (фітоестрогени). При вагітності або гормонозалежних захворюваннях — спершу порадьтеся з лікарем.",
+disc:"Результат має інформаційний характер і не є медичним діагнозом. Можливі причини засновані на дослідженнях і підходах нутриціології та біохакінгу. При стійких проблемах зі шкірою або здоров'ям зверніться до лікаря.",
+good:"Добре",medium:"Середньо",attention:"Увага",
+noSample:"Аналіз недоступний у цьому перегляді. Відкрийте сторінку в Claude, увійшовши в акаунт.",failed:"Не вдалося проаналізувати. Спробуйте ще раз.",badPhoto:"Фото не підходить для аналізу: ",noFile:"Додайте фото і погодьтеся на обробку."},
+ru:{step1:"Сначала скопируйте результаты сканера",copied:"✓ Скопировано",proof:"Я сама пользуюсь этой системой — и вместе со мной миллионы людей в мире уже почувствовали, как меняются самочувствие и внешний вид.",role:"wellness-проводник",heroTitle:"Узнайте, что мешает вам выглядеть и чувствовать себя моложе — и как это исправить",heroSub:"Короткий опрос + селфи. За 2 минуты AI-сканер:",f1:"оценит 13 параметров вашей кожи",f2:"покажет внутренние причины, которые влияют на ваш внешний вид",f3:"подберёт персональную программу, как убрать эти причины, чтобы выглядеть и чувствовать себя моложе",tease1:"Дальше — ваши персональные рекомендации. Сохраните их или сделайте скриншот.",tease2:"А в самом конце я покажу самый простой способ выполнить их все: без сложных диет, строгого контроля питания и изнурительных тренировок. Даже если у вас очень активная, стрессовая жизнь.",leadPT:"Если соблюдать все рекомендации сложно, есть решение проще",leadPitch:"В реальной жизни очень сложно соблюдать все рекомендации: каждый день съедать нужные нормы микроэлементов, жить по строгой системе питания и тренировок. Сон и еда часто не складываются.\n\nЕсли вы не хотите собирать горы разных добавок и пить горстями таблетки из аптеки, не зная, усваиваются ли они (обычно максимум на 30%), — немецкие учёные уже нашли простое решение. Они разработали программу клеточного питания, которая помогает чувствовать себя и выглядеть моложе.\n\nНапишите мне в Telegram, и я расскажу о немецкой системе клеточного питания со специальной технологией доставки нутриентов прямо в клетку. Она даёт биодоступность (усвоение микроэлементов) до 98%. Система имеет более 100 патентов, а международная немецкая компания работает более чем в 100 странах и имеет более 33 лет опыта.",needTitle:"Чего может не хватать вашему организму",needSub:"Проблемы, которые показал сканер, редко бывают по отдельности. Вот что за ними часто стоит и сколько чего нужно в день.",needDaily:"Что нужно каждый день",needHab:"Что ещё важно",lifeTitle:"Общие привычки",leadCtaT:"Получите персональную программу ухода и омоложения",leadCtaSub:"Напишите мне в Telegram — бесплатно подберу уход и рекомендации именно под ваш результат.",leadBtn:"Получить персональную программу ухода и омоложения по результатам сканирования",copyRes:"Скопировать результаты сканера",sendRes:"Отправить мои результаты, чтобы на их основе подобрать персональную программу омоложения",resFull:"Мои результаты AI-сканера",leadMsg:"Привет! Хочу получить персональную программу ухода и омоложения и бесплатно подобрать уход и питание.",resL:"Мой результат AI-сканера",ageL:"возраст кожи",attL:"обратить внимание",bridge:'В нашем темпе жизни сложно каждый день выполнять все эти рекомендации. Поэтому правильный уход и питание можно упростить: добавить готовые коктейли, в которых 350 учёных собрали все нужные микронутриенты с биодоступностью 98%. Просто выпивая вкусный коктейль, вы уже получаете всё необходимое для здоровья и кожи.',tgMsg:'Привет! Хочу попасть на бесплатную консультацию по подбору продуктов для омоложения самочувствия и внешности. Также интересно узнать о скидке 30%.',shopBtn:'Смотреть в магазине',copyMsg:'Скопировать текст сообщения',heic:"Этот формат фото (HEIC) не открывается. Сделайте скриншот фото и загрузите его или в настройках камеры выберите JPEG.",badFile:"Не удалось открыть фото. Попробуйте другое фото или скриншот.",busy:"Слишком много запросов. Подождите минуту и попробуйте ещё раз.",start:"Начать сканирование",back:"Назад",next:"Далее",of:"Вопрос {a} из {b}",
+phTitle:"Теперь селфи",phSub:"Фото нужно только для анализа и нигде не сохраняется.",phEmpty:"Здесь появится ваше фото",selfie:"Сделать селфи",upload:"Загрузить фото",t1:"Обязательно хороший свет, желательно дневной: встаньте лицом к окну",t2:"Крупно: лицо полностью в рамке, ничего не обрезано",t3:"Без макияжа, волосы убраны с лица",t4:"Смотрите прямо в камеру, без фильтров",consent:"Даю согласие на обработку фото для анализа. Фото не сохраняется.",analyze:"Анализировать",
+l1:"Анализирую анкету",l2:"Считываю лицо",l3:"Оцениваю 13 параметров кожи",l4:"Ищу возможные причины",l5:"Подбираю уход",l6:"Подбираю питание",l7:"Почти готово",
+resTitle:"Ваш разбор кожи",skinAge:"Ориентировочный возраст кожи",skinType:"Тип кожи",lifeN:"Питание",lifeS:"Сон",lifeM:"Движение",lifeC:"Уход",prodTitle:"Чтобы упростить себе всё это",careL:"Уход для лица: ",
+ctaTitle:"Подберём продукты именно под вас",ctaSub:"Уже за короткое время вы почувствуете, что чувствуете себя лучше, а выглядите свежее и моложе. Получите от Тани бесплатную консультацию по подбору + возможность купить продукты со скидкой до 30%.",ctaBtn:"Написать Тане",again:"Пройти ещё раз",
+iso:"Women+ и Generation 50+ содержат изофлавоны (фитоэстрогены). При беременности или гормонозависимых заболеваниях — сначала посоветуйтесь с врачом.",
+disc:"Результат носит информационный характер и не является медицинским диагнозом. Возможные причины основаны на исследованиях и подходах нутрициологии и биохакинга. При стойких проблемах с кожей или здоровьем обратитесь к врачу.",
+good:"Хорошо",medium:"Средне",attention:"Внимание",
+noSample:"Анализ недоступен в этом просмотре. Откройте страницу в Claude, войдя в аккаунт.",failed:"Не удалось проанализировать. Попробуйте ещё раз.",badPhoto:"Фото не подходит для анализа: ",noFile:"Добавьте фото и дайте согласие на обработку."},
+en:{step1:"First, copy your scan results",copied:"✓ Copied",proof:"I use this system myself — and together with me millions of people around the world have already felt how their wellbeing and appearance change.",role:"wellness guide",heroTitle:"Find out what stops you looking and feeling younger — and how to fix it",heroSub:"A short quiz + a selfie. In 2 minutes the AI scanner will:",f1:"rate 13 parameters of your skin",f2:"show the inner causes that affect how you look",f3:"build a personal plan to remove those causes so you look and feel younger",tease1:"Next come your personal recommendations. Save them or take a screenshot.",tease2:"And at the very end I'll show you the simplest way to follow them all: no complicated diets, no strict food tracking and no exhausting workouts. Even if your life is very busy and stressful.",leadPT:"If following all these recommendations is hard, there is a simpler solution",leadPitch:"In real life it's very hard to follow every recommendation: eat the right amounts of micronutrients every day, live by a strict nutrition and training plan. Sleep and food often don't work out.\n\nIf you don't want to collect piles of supplements and swallow handfuls of pharmacy pills without knowing whether they're absorbed (usually 30% at most), German scientists have already found a simple solution. They developed a cellular nutrition programme that helps you feel and look younger.\n\nMessage me on Telegram and I'll tell you about the German cellular nutrition system with a special technology that delivers nutrients straight into the cell. It gives bioavailability (absorption of micronutrients) of up to 98%. The system holds more than 100 patents, and the international German company operates in more than 100 countries with over 33 years of experience.",needTitle:"What your body may be missing",needSub:"The problems the scan found rarely come alone. Here is what often lies behind them and how much of what you need each day.",needDaily:"What you need daily",needHab:"What else matters",lifeTitle:"General habits",leadCtaT:"Get your personal care and rejuvenation plan",leadCtaSub:"Message me on Telegram — I'll choose skincare and recommendations for your result, free of charge.",leadBtn:"Get my personal care and rejuvenation plan based on my scan",copyRes:"Copy my scan results",sendRes:"Send my results so a personal rejuvenation plan can be built from them",resFull:"My AI scan results",leadMsg:"Hi! I'd like a personal care and rejuvenation plan and a free selection of skincare and nutrition.",resL:"My AI scan result",ageL:"skin age",attL:"needs attention",bridge:"With today's pace of life it's hard to follow all of this every day. So you can make good nutrition and care simple: add ready-made drinks in which 350 scientists combined all the micronutrients you need, with 98% bioavailability. Just by drinking a tasty cocktail you already get everything your health and skin need.",tgMsg:"Hi! I'd like to book a free consultation to choose products that rejuvenate my wellbeing and appearance. I'm also interested in the 30% discount.",shopBtn:'View in shop',copyMsg:'Copy the message text',heic:"This photo format (HEIC) can't be opened. Upload a screenshot of the photo, or switch your camera to JPEG.",badFile:"The photo couldn't be opened. Try another photo or a screenshot.",busy:"Too many requests. Wait a minute and try again.",start:"Start the scan",back:"Back",next:"Next",of:"Question {a} of {b}",
+phTitle:"Now a selfie",phSub:"The photo is used only for the analysis and is not stored.",phEmpty:"Your photo will appear here",selfie:"Take a selfie",upload:"Upload a photo",t1:"Good light is a must, daylight is best: face a window",t2:"Close up: your whole face inside the frame, nothing cut off",t3:"No make-up, hair away from your face",t4:"Look straight into the camera, no filters",consent:"I agree to my photo being processed for the analysis. It is not stored.",analyze:"Analyse",
+l1:"Reading your answers",l2:"Scanning your face",l3:"Rating 13 skin parameters",l4:"Looking for possible causes",l5:"Choosing skincare",l6:"Choosing nutrition",l7:"Almost ready",
+resTitle:"Your skin report",skinAge:"Estimated skin age",skinType:"Skin type",lifeN:"Nutrition",lifeS:"Sleep",lifeM:"Movement",lifeC:"Skincare",prodTitle:"To make all of this simple",careL:"Face care: ",
+ctaTitle:"Products chosen just for you",ctaSub:"In a short time you'll feel better, look fresher and feel younger. Get a free product consultation from Tania + the chance to buy the products with up to 30% off.",ctaBtn:"Message Tania",again:"Start again",
+iso:"Women+ and Generation 50+ contain isoflavones (phytoestrogens). If you are pregnant or have a hormone-dependent condition, check with your doctor first.",
+disc:"This result is for information only and is not a medical diagnosis. Possible causes are based on research and on nutrition and biohacking approaches. For persistent skin or health problems, see a doctor.",
+good:"Good",medium:"Fair",attention:"Attention",
+noSample:"The analysis isn't available in this view. Open the page in Claude while signed in.",failed:"The analysis didn't work. Please try again.",badPhoto:"This photo can't be analysed: ",noFile:"Add a photo and tick the consent box."}};
+
+const PARAMS={hydration:["Зволоженість","Увлажнённость","Hydration"],wrinkles:["Зморшки","Морщины","Wrinkles"],firmness:["Пружність","Упругость","Firmness"],redness:["Почервоніння","Покраснения","Redness"],breakouts:["Висипання","Высыпания","Breakouts"],tone:["Колір обличчя","Цвет лица","Skin tone"],spots:["Пігментація","Пигментация","Dark spots"],eyes:["Зона навколо очей","Зона вокруг глаз","Under-eye area"],puffiness:["Набряклість","Отёчность","Puffiness"],pores:["Пори","Поры","Pores"],texture:["Текстура","Текстура","Texture"],radiance:["Сяйво","Сияние","Radiance"],oiliness:["Жирність","Жирность","Oiliness"]};
+const LI={uk:0,ru:1,en:2};
+
+const Q=[
+{id:"sex",type:"opt",t:["Ваша стать","Ваш пол","Your sex"],o:[["Жінка","Женщина","Female"],["Чоловік","Мужчина","Male"]]},
+{id:"age",type:"opt",t:["Скільки вам років?","Сколько вам лет?","How old are you?"],o:[["до 18","до 18","under 18"],["18–29","18–29","18–29"],["30–38","30–38","30–38"],["39–44","39–44","39–44"],["45–49","45–49","45–49"],["50+","50+","50+"]]},
+{id:"meno",type:"sl",min:0,max:10,def:0,when:a=>a.sex===0&&a.age>=3,t:["Чи маєте ви прояви перименопаузи?","Есть ли у вас проявления перименопаузы?","Do you have signs of perimenopause?"],h:["Поганий сон, припливи, нерегулярні місячні або їх уже немає","Плохой сон, приливы, нерегулярные месячные или их уже нет","Poor sleep, hot flushes, irregular periods or none any more"],
+anc:[[0,"Ще немає проявів","Ещё нет проявлений","No signs yet"],[5,"Є окремі прояви","Есть отдельные проявления","Some signs"],[10,"Я вже повністю в менопаузі","Я уже полностью в менопаузе","Fully in menopause"]]},
+{id:"sleep",type:"opt",t:["Як ви спите?","Как вы спите?","How do you sleep?"],o:[["Сплю достатньо, висипаюся і почуваюся відновленою","Сплю достаточно, высыпаюсь и чувствую себя восстановленной","I sleep enough, wake up rested and restored","Сплю достатньо, висипаюся і почуваюся відновленим","Сплю достаточно, высыпаюсь и чувствую себя восстановленным"],["Сплю начебто достатньо, але зранку часто невиспана, ніби вже втомлена","Сплю вроде достаточно, но утром часто невыспавшаяся, как будто уже уставшая","I seem to sleep enough, but often wake up unrested, as if already tired","Сплю начебто достатньо, але зранку часто невиспаний, ніби вже втомлений","Сплю вроде достаточно, но утром часто невыспавшийся, как будто уже уставший"],["Сплю мало і погано, часто прокидаюся, зранку вже втомлена","Сплю мало и плохо, часто просыпаюсь, утром уже уставшая","I sleep little and badly, wake up often, and I'm tired in the morning","Сплю мало і погано, часто прокидаюся, зранку вже втомлений","Сплю мало и плохо, часто просыпаюсь, утром уже уставший"]]},
+{id:"water",type:"opt",t:["Скільки чистої води п'єте за день?","Сколько чистой воды пьёте в день?","How much plain water do you drink a day?"],o:[["1,5 л і більше","1,5 л и больше","1.5 l or more"],["Близько 1 л","Около 1 л","About 1 l"],["Менше 1 л","Меньше 1 л","Less than 1 l"]]},
+{id:"sweet",type:"opt",t:["Як часто тягне на солодке?","Как часто тянет на сладкое?","How often do you crave sweets?"],o:[["Рідко","Редко","Rarely"],["Кілька разів на тиждень","Несколько раз в неделю","A few times a week"],["Щодня","Каждый день","Every day"]]},
+{id:"gut",type:"opt",t:["Чи буває здуття, важкість або нерегулярне травлення?","Бывает ли вздутие, тяжесть или нерегулярное пищеварение?","Do you get bloating, heaviness or irregular digestion?"],o:[["Ні","Нет","No"],["Іноді","Иногда","Sometimes"],["Часто","Часто","Often"]]},
+{id:"energy",type:"opt",t:["Як ви почуваєтеся вдень?","Как вы себя чувствуете днём?","How do you feel during the day?"],o:[["Енергійно","Энергично","Energetic"],["Буває спад після обіду","Бывает спад после обеда","An afternoon slump"],["Постійна втома, кава не допомагає","Постоянная усталость, кофе не помогает","Constantly tired, coffee doesn't help"]]},
+{id:"food",type:"sl",min:1,max:10,def:5,t:["Наскільки вам вдається правильно харчуватися?","Насколько вам удаётся правильно питаться?","How well do you manage to eat right?"],h:["Пересуньте повзунок","Передвиньте ползунок","Move the slider"],
+anc:[[1,"Взагалі не вдається стежити за харчуванням","Вообще не удаётся следить за питанием","I can't keep track of my diet at all"],[4,"Стараюся, але явно не добираю білка","Стараюсь, но явно не добираю белка","I try, but I clearly eat too little protein"],[7,"Контролюю КБЖВ, але не рахую вітаміни й мікроелементи","Контролирую КБЖУ, но не считаю витамины и микроэлементы","I track calories and macros, not vitamins and minerals"],[10,"Суворо контролюю калорії, БЖВ, вітаміни й мікроелементи","Строго контролирую калории, БЖУ, витамины и микроэлементы","I strictly track calories, macros, vitamins and minerals"]]},
+{id:"move",type:"opt",t:["Скільки ви рухаєтеся?","Сколько вы двигаетесь?","How active are you?"],o:[["Майже не рухаюся","Почти не двигаюсь","Hardly at all"],["1–2 тренування на тиждень","1–2 тренировки в неделю","1–2 workouts a week"],["3 і більше тренувань на тиждень","3 и больше тренировок в неделю","3+ workouts a week"]]},
+{id:"stress",type:"opt",t:["Який у вас рівень стресу?","Какой у вас уровень стресса?","How stressed are you?"],o:[["Низький","Низкий","Low"],["Середній","Средний","Moderate"],["Високий","Высокий","High"]]},
+{id:"country",type:"opt",t:["У якій країні ви живете?","В какой стране вы живёте?","Which country do you live in?"],h:["Щоб показати магазин вашої країни","Чтобы показать магазин вашей страны","So we can show your country's shop"],o:[["Польща","Польша","Poland"],["Україна","Украина","Ukraine"],["Німеччина","Германия","Germany"],["Чехія","Чехия","Czechia"],["Австрія","Австрия","Austria"],["Італія","Италия","Italy"],["Іспанія","Испания","Spain"],["Інша країна","Другая страна","Other country"]]},
+{id:"spf",type:"opt",t:["Чи користуєтеся ви SPF щодня?","Пользуетесь ли вы SPF каждый день?","Do you use SPF every day?"],o:[["Так","Да","Yes"],["Іноді","Иногда","Sometimes"],["Ні","Нет","No"]]}];
+
+// Налаштування: Тетяна підставляє свої дані сюди
+const CFG={
+ mode:"clients",                // "clients" — з продуктами; "leads" — лід-магніт без продуктів
+ tg:"tania_pro_health",          // Telegram username (без @) — уточнити
+ tp:"22288344",                  // спонсорський номер для посилань fitline.com (?tp=)
+ shop:"https://22288344.fitline.com", // загальне посилання на магазин, якщо немає посилання на продукт
+ cc:["pl","ua","de","cz","at","it","es",""],
+ loc:{pl:"pl-pl",ua:"uk-ua",de:"de-de",cz:"cs-cz",at:"de-at",it:"it-it",es:"es-es"},
+ ids:{"Women+":"0709062"},       // номери продуктів на fitline.com
+ img:{}                          // назва продукту → файл фото, напр. "Beauty":"img/beauty.png"
+};
+const S={lang:"uk",a:{},i:0,img:null};
+const $=id=>document.getElementById(id);
+const L=()=>LI[S.lang];
+const tx=k=>T[S.lang][k]||k;
+
+function applyLang(){
+ document.documentElement.lang=S.lang==="uk"?"uk":S.lang;
+ document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=tx(e.dataset.t)});
+ document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===S.lang));
+ if(!$("s-quiz").classList.contains("hide"))renderQ();
+ if(S.res)renderRes(S.res);tgSet();
+ try{localStorage.setItem("lang",S.lang)}catch(e){}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>{S.lang=b.dataset.lang;applyLang()});
+
+function show(id){["s-hero","s-quiz","s-photo","s-load","s-res"].forEach(s=>$(s).classList.toggle("hide",s!==id));window.scrollTo(0,0)}
+const active=()=>Q.filter(q=>!q.when||q.when(S.a));
+
+const lab=(o,l)=>S.a.sex===1&&l<2&&o[3+l]?o[3+l]:o[l];
+function renderQ(){
+ const qs=active(),q=qs[S.i],l=L();
+ $("pbar").style.width=((S.i)/(qs.length)*100)+"%";
+ $("qstep").textContent=tx("of").replace("{a}",S.i+1).replace("{b}",qs.length);
+ let h=`<h2>${q.t[l]}</h2>`+(q.h?`<p class="hint">${q.h[l]}</p>`:"");
+ if(q.type==="opt"){h+=`<div class="opts">`+q.o.map((o,i)=>`<button class="opt" data-i="${i}" aria-pressed="${S.a[q.id]===i}"><b></b>${lab(o,l)}</button>`).join("")+`</div>`}
+ else{const v=S.a[q.id]??q.def;S.a[q.id]=v;
+  h+=`<div class="sl"><output id="slv">${v}</output><input id="sl-${q.id}" type="range" min="${q.min}" max="${q.max}" value="${v}" aria-label="${q.t[l]}"><ul class="anc">`+q.anc.map(a=>`<li data-v="${a[0]}"><span>${a[0]}</span>${a[l+1]}</li>`).join("")+`</ul></div>`}
+ $("qbox").innerHTML=h;
+ if(q.type==="opt")$("qbox").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{S.a[q.id]=+b.dataset.i;renderQ();setTimeout(go,180)});
+ else{const r=$("sl-"+q.id),mark=()=>{const v=+r.value;S.a[q.id]=v;$("slv").textContent=v;let best=null;q.anc.forEach(a=>{if(v>=a[0])best=a[0]});$("qbox").querySelectorAll(".anc li").forEach(li=>li.classList.toggle("on",+li.dataset.v===best))};r.oninput=mark;mark()}
+ $("next").disabled=S.a[q.id]===undefined;
+ $("back").textContent=tx("back");$("next").textContent=tx("next");
+ snap();
+}
+function go(){const qs=active();if(S.a[qs[S.i].id]===undefined)return;if(S.i<qs.length-1){S.i++;renderQ()}else{show("s-photo");snap()}}
+$("start").onclick=()=>{S.i=0;show("s-quiz");renderQ()};
+$("next").onclick=go;
+$("back").onclick=()=>{if(S.i>0){S.i--;renderQ()}else show("s-hero")};
+$("pback").onclick=()=>{S.i=active().length-1;show("s-quiz");renderQ()};
+
+const readURL=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)});
+async function decode(file){
+ if(window.createImageBitmap){try{return await createImageBitmap(file)}catch(e){}}
+ for(const src of [()=>URL.createObjectURL(file),()=>readURL(file)]){try{const im=new Image();im.src=await src();await im.decode();return im}catch(e){}}
+ if(window.heic2any&&/heic|heif/i.test(file.type+file.name)){const j=await heic2any({blob:file,toType:"image/jpeg",quality:.9});return decode(Array.isArray(j)?j[0]:j)}
+ throw new Error("decode");
+}
+async function prep(file){
+ const im=await decode(file);const w=im.width,h=im.height;
+ const k=Math.min(1,1024/Math.max(w,h));const c=document.createElement("canvas");c.width=Math.round(w*k);c.height=Math.round(h*k);
+ c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+ const preview=c.toDataURL("image/jpeg",.88);
+ const blob=await new Promise(r=>c.toBlob(b=>r(b),"image/jpeg",.88));
+ return {blob,preview};
+}
+function onFile(e){const f=e.target.files[0];e.target.value="";if(!f)return;$("perr").classList.add("hide");
+ prep(f).then(({blob,preview})=>{S.img=blob;const fr=$("frame");fr.querySelector("img")?.remove();$("noimg").classList.add("hide");const im=document.createElement("img");im.alt="";im.src=preview;fr.prepend(im);check()})
+ .catch(()=>{const heic=/heic|heif/i.test(f.type+f.name);$("perr").textContent=heic?tx("heic"):tx("badFile");$("perr").classList.remove("hide")})}
+$("cam").onchange=onFile;$("file").onchange=onFile;
+document.querySelectorAll("label.cta").forEach(l=>l.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$(l.htmlFor).click()}});
+function check(){$("analyze").disabled=!(S.img&&$("agree").checked)}
+$("agree").onchange=check;
+
+const ANS=()=>{const l=2,r=[];active().forEach(q=>{const v=S.a[q.id];if(q.type==="opt")r.push(`${q.t[l]} ${q.o[v][l]}`);else{let best=q.anc[0];q.anc.forEach(a=>{if(v>=a[0])best=a});r.push(`${q.t[l]} ${v}/${q.max} (${best[3]})`)}});return r.join("\n")};
+
+const CATALOG=`FitLine products you may recommend (use these exact names):
+- Optimal Set: PowerCocktail in the morning + Restorate in the evening. The base that covers basic daily needs: gut, energy, sleep and recovery. Best when 3+ different areas show problems.
+- PowerCocktail: Basics + Activize in one drink. Standard for gut and energy.
+- Basics: fibre, live lactic acid bacteria, vitamins C, E, provitamin A, selenium, fruit and vegetable extracts. The gut product: breakouts, uneven texture, dull or sallow tone, puffiness, redness linked to digestion.
+- Activize Oxyplus: B vitamins (niacin, B1, B2, B6, B12, folate, biotin), vitamin C. Energy and metabolism; increases oxygen supply to cells (company data: by more than 10%); better uptake of nutrients and elimination of waste. For dullness, low radiance, tired look, puffiness, low energy.
+- Restorate: bioavailable magnesium, calcium, zinc, copper, iron, selenium, vitamin D, taken in the evening. Magnesium supports the nervous system and effective overnight recovery, so sleep is deep and restful. For under-eye area, poor sleep, stress; zinc for pores, oiliness, breakouts.
+- Beauty: collagen peptides, vitamin C, E, biotin, niacin, zinc, copper. Collagen peptides stimulate the body's own collagen, elastin and hyaluronic acid. For dryness, wrinkles, loss of firmness.
+- PowerCocktail Junior: caffeine-free vitamin and mineral drink for children and teenagers. The only base product for under 18.
+- Women+ (new powder drink for women 45+ / perimenopause): vitamin B6, iron, zinc, vitamin C, soy isoflavones (phytoestrogens), red ginseng, pomegranate, chamomile, artichoke. Supports hormonal activity, energy, less tiredness. When estrogen falls, skin loses collagen, gets drier and less firm. Women only. Recommend if age group is 39-44 or 45-49 with perimenopause score 3+, or 45-49 generally.
+- Generation 50+: isoflavones 50 mg, coenzyme Q10 30 mg, omega-3 (DHA), lutein, red ginseng; added to PowerCocktail. For 50+ or perimenopause score 7+.
+- ProShape Amino: amino acids, a ready source of protein building blocks. For people who don't get enough protein (nutrition slider about 4 or less, or "not enough protein"), especially 40+: protein is the building material for collagen, firm skin and muscle.
+- Zellschutz: antioxidants (vitamins C, E, beta-carotene, selenium, polyphenols). For pigmentation, sallow tone, sun damage, smokers.
+- D-Drink: detox support. For puffiness and dull tone.
+- Omega 3+E: omega-3 and vitamin E. For dryness, cell protection.
+- Q10 Plus: coenzyme Q10 + vitamin E. Cell energy, wrinkles.
+Face care (separate list, not counted in the 3 products): Skin Activize Serum (Activize complex, hyaluronic acid, niacinamide, Q10: smooths, gives skin oxygen and energy; 2 drops morning and evening before cream) and Skin 4ever enriched day and night creams (hydration, collagen and elastin, filler effect, for 35+).`;
+
+const PITCH=lang=>`- pitch: in ${lang}, in the first person of Tania (a woman), 3-4 short paragraphs separated by a blank line (\\n\\n), 2-3 sentences each. Paragraph 1: sum up that THEIR problems are linked and one pulls another (e.g. poor sleep -> hormones go off -> dryness, puffiness, fatigue), using their actual results. Paragraph 2: "If following all these recommendations looks hard to fit into your life — such strict nutrition, so much exercise, and sleep, food and care that don't work out — there is a simple solution." Then: if you don't want to collect a pile of supplements and handfuls from the pharmacy, make sure they are absorbed and combined correctly, and pour money down the drain — German scientists have already found a very simple solution: more than 350 scientists at a research institute developed a cellular nutrition programme that helps you feel and look younger. Paragraph 3: "Message me on Telegram and I'll tell you about the cellular nutrition system with a special technology that gives up to 98% absorption of micronutrients, protected by more than 100 patents, from a modern German company with 33 years on the market." Never mention cocktails, drinks, brands or product names. No medical diagnoses. Match the person's sex in grammar; for under 18 talk about energy, skin and sleep, not rejuvenation.
+`;
+function prompt(){
+ const lang={uk:"Ukrainian",ru:"Russian",en:"English"}[S.lang];
+ return `You are a team of a nutritionist, a doctor, a cosmetologist and a biohacking specialist. Look at the attached selfie and the quiz answers, and write a skin report for this person (sex and age group are in the answers). Explain how what you see on the face can be linked to how the body works (gut, sleep and nervous system, metabolism and oxygen supply, hormones and estrogen decline, protein and collagen, micronutrients, water), and how she can improve it.
+
+Rules:
+- Write every text field in ${lang}. Warm, simple, motivating, addressing the person as "you" (formal), with grammar matching their sex. No medical diagnoses: say "often linked to", "may be related to".
+- If the photo is not a clear, well-lit, front-facing photo of one real human face, set photoOk false, give a short reason in photoIssue, and leave other fields empty.
+- Rate each of these 13 parameters 0-100 (100 = excellent): hydration, wrinkles, firmness, redness, breakouts, tone, spots, eyes, puffiness, pores, texture, radiance, oiliness. status: "good" if 75+, "medium" if 50-74, "attention" below 50. Be realistic and varied, not all the same. note = what you see (1 sentence). causes = possible inner causes, tied to their quiz answers where they fit (1-2 sentences).
+- needs: 4-6 blocks, the heart of the report. Each block = one body system behind THEIR problems (quiz answers + weakest parameters). If gut problems, breakouts, uneven texture, dull tone, redness or puffiness show up at all, the FIRST block is always gut and microbiome. Then, by importance: metabolism, energy and oxygen supply; sleep and nervous system; ONE combined block 'collagen, protein, hydration and hormones' (never split collagen, protein, firmness, dryness and estrogen into separate blocks; water goes here too); muscle and bones (40+); antioxidant protection and pigmentation. Never repeat the same topic in two blocks. For each: title; linked = ids of the parameters it explains; why = 2-3 sentences linking the visible problem to a likely deficiency of specific micronutrients, fibre, protein or bacteria, and to how the body works; daily = 3-5 items with concrete daily amounts and food equivalents, written so the person sees how much effort it takes; habits = 1-3 items. Use these reference facts where relevant (don't invent other numbers): fibre 25-30 g a day (≈ 6-7 portions of vegetables, fruit, whole grains, legumes); probiotics: lactobacilli and bifidobacteria, fermented foods every day (kefir, natural yoghurt, sauerkraut, kimchi), plus prebiotic fibre and plant enzymes for digestion; magnesium 300-400 mg a day, ordinary magnesium forms are absorbed only by about 20-30%, so a highly absorbable form matters, works together with vitamin B6; calcium 1000-1200 mg a day for women 40+, absorbed only together with vitamin D3, vitamin K2 and magnesium; vitamin D is low in most people in Europe in autumn and winter; protein 1.2-1.6 g per kg of body weight a day after 40, spread over meals; from about 30 the body loses 3-8% of muscle mass per decade and faster after 60, which leads to sarcopenia, and in women after 40 bone loss speeds up (osteoporosis prevention), so strength training 2-3 times a week; collagen is made only with enough protein, vitamin C, zinc and copper; from about age 25 skin loses roughly 1% of its collagen a year, and as estrogen falls in menopause up to 30% in the first 5 years (hence dryness, loss of firmness, sagging); estrogen also supports the skin's own hyaluronic acid and moisture; so collagen peptides in a soluble, well-absorbed form, 5-10 g a day, together with vitamin C and biotin; omega-3 EPA+DHA 250-500 mg a day ≈ 2 portions of oily fish a week, fat-soluble omega is absorbed poorly without fats and the right form; antioxidants: vitamins C and E, beta-carotene, selenium, polyphenols from berries, plus daily SPF; B vitamins, iron and oxygen for energy and metabolism, plus fresh air and movement; water 30 ml per kg of body weight. For men focus on gut, energy, sleep and stress, protein and muscle, zinc and vitamin D. Never name products or brands in needs.
+- products: ${CFG.mode==="leads"?"return an empty array.":""} at most 3 FitLine products from the catalog, the best fit for the most problems found; if 3+ areas are involved, start with Optimal Set. For each: name exactly as in the catalog and "why" (1-2 sentences, linked to their results).
+- care: 1-2 sentences recommending the face care products (for under 18: only gentle basic care and SPF, no anti-age products).
+- Do not judge whether the photo matches the person's sex or age; analyse whoever is in the photo.
+- Under 18: recommend only caffeine-free products suitable for teenagers: PowerCocktail Junior, Basics, Restorate, Omega 3+E. Never Activize, PowerCocktail, Optimal Set, Women+, Generation 50+, ProShape Amino or Q10 for them.
+- Women+ and perimenopause topics only for women; for men focus on gut, energy, sleep, stress, protein and antioxidants.
+
+${CATALOG}
+
+Quiz answers:
+${ANS()}
+
+Return only JSON:
+{"photoOk":true,"photoIssue":"","score":0,"skinAge":0,"skinType":"","summary":"","params":[{"id":"hydration","score":0,"status":"good","note":"","causes":""}],"needs":[{"title":"","linked":["eyes"],"why":"","daily":[],"habits":[]}],"products":[{"name":"","why":""}],"care":""}`;
+}
+
+const toB64=b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=no;r.readAsDataURL(b)});
+const sample={json:async(p,o)=>{const img=await toB64(o.images[0]);
+ const res=await fetch("/.netlify/functions/analyze",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:p,image:img})});
+ if(res.status===429)throw{code:"rate_limited"};if(!res.ok)throw{code:"server_"+res.status};return res.json()}};
+let timer=null;
+function loading(){const k=["l1","l2","l3","l4","l5","l6","l7"];let n=0;$("lsteps").innerHTML=k.map(x=>`<li>${tx(x)}</li>`).join("");
+ const tick=()=>{const li=$("lsteps").children;[...li].forEach((e,i)=>{e.className=i<n?"done":i===n?"now":""});$("lmsg").textContent=tx(k[Math.min(n,k.length-1)])+"…";if(n<k.length-1)n++};tick();timer=setInterval(tick,2600)}
+function fail(msg){clearInterval(timer);show("s-photo");$("perr").textContent=msg;$("perr").classList.remove("hide")}
+
+$("analyze").onclick=async()=>{
+ $("perr").classList.add("hide");
+ if(!S.img||!$("agree").checked){fail(tx("noFile"));return}
+ show("s-load");loading();
+ try{
+  const r=await sample.json(prompt(),{images:[S.img],modelTier:"default"});
+  clearInterval(timer);
+  if(!r||r.photoOk===false){fail(tx("badPhoto")+(r?.photoIssue||""));return}
+  S.res=r;renderRes(r);show("s-res");
+ }catch(e){fail(e?.code==="not_granted"?tx("noSample"):e?.code==="rate_limited"?tx("busy"):tx("failed")+(e?.code?` (${e.code})`:""))}
+};
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const col=s=>s>=75?"#1f8a5b":s>=50?"#ef7d2d":"#c0392b";
+const JAR='<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="14" y="8" width="32" height="8" rx="3" fill="#6b3fa0"/><rect x="12" y="16" width="36" height="38" rx="6" fill="#fff" stroke="#6b3fa0" stroke-width="2"/><rect x="12" y="30" width="36" height="6" fill="#c8102e"/></svg>';
+function link(name){const cc=CFG.cc[S.a.country]||"",id=Object.entries(CFG.ids).find(([k])=>(name||"").includes(k))?.[1];
+ if(cc&&id&&CFG.tp)return `https://www.fitline.com/${cc}/${CFG.loc[cc]}/products/${id}?tp=${encodeURIComponent(CFG.tp)}`;
+ return /^https:\/\//.test(CFG.shop)?CFG.shop:""}
+function res(){const r=S.res;if(!r)return "";const l=L();
+ const ps=(r.params||[]).slice().sort((a,b)=>a.score-b.score).map(p=>`• ${PARAMS[p.id]?PARAMS[p.id][l]:p.id}: ${p.score}/100`).join("\n");
+ return `${tx("resFull")}:\n${tx("skinAge")}: ${r.skinAge}; ${tx("skinType")}: ${r.skinType}; ${r.score}%\n${ps}`}
+function msg(){const lead=CFG.mode==="leads";let m=tx(lead?"leadMsg":"tgMsg");if(S.res&&$("sendres").checked)m+="\n\n"+res();return m}
+function tgSet(){const lead=CFG.mode==="leads";$("tglink").href=`https://t.me/${CFG.tg}?text=${encodeURIComponent(msg())}`;$("tglink").textContent=tx(lead?"leadBtn":"ctaBtn");
+ if(lead){$("ctat").textContent=tx("leadCtaT");$("ctas").textContent=tx("leadCtaSub")}}
+function renderRes(r){
+ const l=L(),sc=Math.max(0,Math.min(100,+r.score||0));
+ $("garc").setAttribute("stroke-dasharray",`${sc*3.14} 315`);$("gtxt").textContent=sc+"%";
+ $("rage").textContent=r.skinAge||"—";$("rtype").textContent=r.skinType||"—";$("rsum").textContent=r.summary||"";
+ const ps=(r.params||[]).slice().sort((a,b)=>a.score-b.score);
+ $("rparams").innerHTML=ps.map(p=>{const st=["good","medium","attention"].includes(p.status)?p.status:"medium";const nm=PARAMS[p.id]?PARAMS[p.id][l]:p.id;
+  return `<div class="pc"><h3>${esc(nm)}<span class="tag ${st}">${esc(tx(st))}</span></h3><div class="meter"><i style="width:${+p.score||0}%;background:${col(+p.score||0)}"></i></div><p>${esc(p.note)}</p><p class="cause">${esc(p.causes)}</p></div>`}).join("");
+ const nm=id=>PARAMS[id]?PARAMS[id][l]:id;
+ $("rneeds").innerHTML=(r.needs||[]).map(n=>`<div class="nd"><h3>${esc(n.title)}</h3><div class="lk">${(n.linked||[]).map(i=>`<span>${esc(nm(i))}</span>`).join("")}</div><p>${esc(n.why)}</p>${(n.daily||[]).length?`<h4>${tx("needDaily")}</h4><ul>${n.daily.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${(n.habits||[]).length?`<h4>${tx("needHab")}</h4><ul>${n.habits.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>`).join("");
+
+ const lead=CFG.mode==="leads";$("rbridge").innerHTML=(lead?tx("leadPitch").replace(/\n\n([^\n]*$)/,"\n\n"+tx("proof")+"\n\n$1"):tx("bridge")).split(/\n\s*\n|\n/).filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join("");$("ptitle").textContent=lead?tx("leadPT"):tx("prodTitle");$("rprod").classList.toggle("hide",lead);
+ const pr=(r.products||[]).slice(0,3);
+ $("rprod").innerHTML=pr.map(p=>{const u=link(p.name),im=CFG.img[p.name];return `<div class="pr"><div class="n">${im?`<img alt="" src="${esc(im)}">`:JAR}</div><div><h3>${esc(p.name)}</h3><p>${esc(p.why)}</p>${u?`<a class="shop" href="${esc(u)}">${tx("shopBtn")}</a>`:""}</div></div>`}).join("");
+ tgSet();
+ $("rcare").textContent=r.care?tx("careL")+r.care:"";$("rcare").classList.toggle("hide",!r.care||lead);
+ $("riso").classList.toggle("hide",lead||!pr.some(p=>/Women|Generation/i.test(p.name||"")));
+ $("riso").textContent=tx("iso");
+}
+$("sendres").onchange=tgSet;
+$("copymsg").onclick=async()=>{try{await navigator.clipboard.writeText(res()||msg());$("copymsg").textContent=tx("copied")}catch(e){}};
+$("again").onclick=()=>{S.a={};S.i=0;S.img=null;S.res=null;$("agree").checked=false;$("frame").querySelector("img")?.remove();$("noimg").classList.remove("hide");check();show("s-hero")};
+
+function snap(){window.claude?.hot?.snapshot?.(()=>({lang:S.lang,a:S.a,i:S.i}))}
+function boot(d){d=d||{};try{S.lang=d.lang||localStorage.getItem("lang")||"uk"}catch(e){S.lang=d.lang||"uk"}if(d.a){S.a=d.a;S.i=d.i||0}applyLang()}
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+</body>
+</html>
