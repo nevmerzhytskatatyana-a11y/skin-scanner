@@ -360,8 +360,13 @@ Return only JSON:
 
 const toB64=b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=no;r.readAsDataURL(b)});
 const sample={json:async(p,o)=>{const img=await toB64(o.images[0]);
- const res=await fetch("/.netlify/functions/analyze",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:p,image:img})});
- if(res.status===429)throw{code:"rate_limited"};if(!res.ok)throw{code:"server_"+res.status};return res.json()}};
+ const res=await fetch("/api/analyze",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:p,image:img})});
+ if(res.status===429)throw{code:"rate_limited"};if(!res.ok){let t="";try{t=await res.text()}catch(e){}throw{code:"server_"+res.status,message:t}}
+ const rd=res.body.getReader(),dec=new TextDecoder();let buf="",out="";
+ for(;;){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});let i;
+  while((i=buf.indexOf("\n"))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);if(!line.startsWith("data:"))continue;
+   try{const ev=JSON.parse(line.slice(5));if(ev.type==="content_block_delta"&&ev.delta?.text)out+=ev.delta.text;if(ev.type==="error")throw{code:"ai_error",message:ev.error?.message}}catch(e){if(e.code)throw e}}}
+ const a=out.indexOf("{"),b=out.lastIndexOf("}");if(a<0||b<0)throw{code:"bad_answer"};return JSON.parse(out.slice(a,b+1))}};
 let timer=null;
 function loading(){const k=["l1","l2","l3","l4","l5","l6","l7"];let n=0;$("lsteps").innerHTML=k.map(x=>`<li>${tx(x)}</li>`).join("");
  const tick=()=>{const li=$("lsteps").children;[...li].forEach((e,i)=>{e.className=i<n?"done":i===n?"now":""});$("lmsg").textContent=tx(k[Math.min(n,k.length-1)])+"…";if(n<k.length-1)n++};tick();timer=setInterval(tick,2600)}
